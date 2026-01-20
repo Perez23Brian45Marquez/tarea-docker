@@ -36,7 +36,7 @@ tarea-docker/
 
 ---
 
-## 🐳 Docker Hub
+##  Docker Hub
 
 **Usuario de Docker Hub:** `briankmp`
 
@@ -214,9 +214,9 @@ docker network rm redtarea
 
 ---
 
-##  Enlaces
+## 🔗 Enlaces
 
-- **GitHub:** [https://github.com/TU-USUARIO/tarea-docker](https://github.com/TU-USUARIO/tarea-docker)
+- **GitHub:** [https://github.com/Perez23Brian45Marquez/tarea-docker](https://github.com/Perez23Brian45Marquez/tarea-docker)
 - **Docker Hub:** [https://hub.docker.com/u/briankmp](https://hub.docker.com/u/briankmp)
 
 ---
