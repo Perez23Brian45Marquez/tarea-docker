@@ -1,0 +1,32 @@
+services:
+  database:
+    build: ../postgres
+    container_name: postgres-tarea
+    environment:
+      POSTGRES_USER: admin
+      POSTGRES_PASSWORD: admin123
+      POSTGRES_DB: tareavdb
+    volumes:
+      - volumentarea:/var/lib/postgresql
+    networks:
+      - redtarea
+    restart: unless-stopped
+
+  webserver:
+    build: ../nginx
+    container_name: nginx-tarea
+    ports:
+      - "80:80"
+    networks:
+      - redtarea
+    depends_on:
+      - database
+    restart: unless-stopped
+
+networks:
+  redtarea:
+    external: true
+
+volumes:
+  volumentarea:
+    external: true

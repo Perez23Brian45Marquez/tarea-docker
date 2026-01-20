@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tarea Docker</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 20px;
+        }
+        
+        .container {
+            background: rgba(255, 255, 255, 0.95);
+            border-radius: 20px;
+            padding: 40px;
+            max-width: 800px;
+            box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3);
+        }
+        
+        h1 {
+            color: #667eea;
+            font-size: 2.5em;
+            margin-bottom: 10px;
+            text-align: center;
+        }
+        
+        h2 {
+            color: #764ba2;
+            font-size: 1.5em;
+            margin: 20px 0 10px 0;
+            border-bottom: 2px solid #667eea;
+            padding-bottom: 10px;
+        }
+        
+        .info-section {
+            background: #f8f9fa;
+            padding: 20px;
+            border-radius: 10px;
+            margin: 20px 0;
+        }
+        
+        .info-item {
+            display: flex;
+            margin: 10px 0;
+            padding: 10px;
+            background: white;
+            border-radius: 5px;
+        }
+        
+        .label {
+            font-weight: bold;
+            color: #667eea;
+            min-width: 150px;
+        }
+        
+        .value {
+            color: #333;
+        }
+        
+        .tech-badge {
+            display: inline-block;
+            background: #667eea;
+            color: white;
+            padding: 8px 16px;
+            border-radius: 20px;
+            margin: 5px;
+            font-size: 0.9em;
+        }
+        
+        .footer {
+            text-align: center;
+            margin-top: 30px;
+            color: #666;
+            font-size: 0.9em;
+        }
+        
+        .docker-icon {
+            font-size: 3em;
+            text-align: center;
+            margin: 20px 0;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="docker-icon">🐳</div>
+        <h1>Tarea Docker - Redes, Volúmenes y Orquestación</h1>
+        
+        <div class="info-section">
+            <h2>📋 Información del Estudiante</h2>
+            <div class="info-item">
+                <span class="label">Nombre:</span>
+                <span class="value">Brian Kevin Marquez Perez</span>
+            </div>
+            <div class="info-item">
+                <span class="label">Carrera:</span>
+                <span class="value">Ingeniería en Sistemas</span>
+            </div>
+            <div class="info-item">
+                <span class="label">Materia:</span>
+                <span class="value">Tecnología Web 1</span>
+            </div>
+        </div>
+        
+        <div class="info-section">
+            <h2>🐳 Componentes del Proyecto</h2>
+            <div class="info-item">
+                <span class="label">Red Docker:</span>
+                <span class="value">redtarea (bridge)</span>
+            </div>
+            <div class="info-item">
+                <span class="label">Volumen Docker:</span>
+                <span class="value">volumentarea</span>
+            </div>
+            <div class="info-item">
+                <span class="label">Base de Datos:</span>
+                <span class="value">PostgreSQL (Puerto 5432)</span>
+            </div>
+            <div class="info-item">
+                <span class="label">Servidor Web:</span>
+                <span class="value">Nginx (Puerto 80)</span>
+            </div>
+        </div>
+        
+        <div class="info-section">
+            <h2>🛠️ Tecnologías Utilizadas</h2>
+            <div style="text-align: center;">
+                <span class="tech-badge">Docker</span>
+                <span class="tech-badge">Docker Compose</span>
+                <span class="tech-badge">PostgreSQL</span>
+                <span class="tech-badge">Nginx</span>
+                <span class="tech-badge">Dockerfile</span>
+            </div>
+        </div>
+        
+        <div class="footer">
+            <p>✅ Proyecto desplegado exitosamente con Docker</p>
+            <p>📦 Datos persistentes en volumentarea</p>
+            <p>🌐 Contenedores conectados en redtarea</p>
+        </div>
+    </div>
+</body>
+</html>
